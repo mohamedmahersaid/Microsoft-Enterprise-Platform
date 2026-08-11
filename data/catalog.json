@@ -1,0 +1,402 @@
+{
+  "forestId": "ms-forest-microsoft-ecosystem",
+  "name": "Microsoft Ecosystem",
+  "description": "Windows Server, Active Directory, Entra ID hybrid identity, Exchange Online/M365, SQL Server, Intune/SCCM and Azure Stack HCI for enterprise architects.",
+  "repository": "Microsoft-Enterprise-Platform",
+  "treeCount": 12,
+  "branchCount": 19,
+  "expectedLeafCount": 48,
+  "levelCounts": {
+    "Advanced": 34,
+    "Beginner": 2,
+    "Enterprise": 6,
+    "Expert": 1,
+    "Intermediate": 5
+  },
+  "leaves": [
+    {
+      "id": "ms-ad-forest-design",
+      "name": "AD DS Forest and Domain Design",
+      "level": "Intermediate",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Active Directory Domain Services",
+      "path": "docs/ms-tree-identity/ms-branch-active-directory/ms-ad-forest-design.md"
+    },
+    {
+      "id": "ms-ad-gpo-security",
+      "name": "Group Policy (GPO), Kerberos and LAPS Hardening for Windows Active Directory",
+      "level": "Advanced",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Active Directory Domain Services",
+      "path": "docs/ms-tree-identity/ms-branch-active-directory/ms-ad-gpo-security.md"
+    },
+    {
+      "id": "ms-ad-dns-dhcp",
+      "name": "Active Directory Integrated DNS Zones and DHCP Service Design",
+      "level": "Intermediate",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Active Directory Domain Services",
+      "path": "docs/ms-tree-identity/ms-branch-active-directory/ms-ad-dns-dhcp.md"
+    },
+    {
+      "id": "ms-entra-connect-sync",
+      "name": "Entra Connect Sync and Cloud Sync",
+      "level": "Intermediate",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Entra ID & Hybrid Identity",
+      "path": "docs/ms-tree-identity/ms-branch-entra-hybrid/ms-entra-connect-sync.md"
+    },
+    {
+      "id": "ms-entra-conditional-access",
+      "name": "Conditional Access and Zero Trust Sign-in",
+      "level": "Advanced",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Entra ID & Hybrid Identity",
+      "path": "docs/ms-tree-identity/ms-branch-entra-hybrid/ms-entra-conditional-access.md"
+    },
+    {
+      "id": "ms-pim-jit",
+      "name": "Entra Privileged Identity Management and Just-in-Time Role Activation",
+      "level": "Advanced",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Entra ID & Hybrid Identity",
+      "path": "docs/ms-tree-identity/ms-branch-entra-hybrid/ms-pim-jit.md"
+    },
+    {
+      "id": "ms-global-secure-access",
+      "name": "Global Secure Access and Identity-Centric Network Access with Entra",
+      "level": "Advanced",
+      "tree": "Windows Server & Hybrid Identity",
+      "branch": "Entra ID & Hybrid Identity",
+      "path": "docs/ms-tree-identity/ms-branch-entra-hybrid/ms-global-secure-access.md"
+    },
+    {
+      "id": "ms-exo-hybrid-mailflow",
+      "name": "Exchange Hybrid and Mail Flow Architecture",
+      "level": "Advanced",
+      "tree": "Exchange/M365 & SQL Server",
+      "branch": "Exchange Online & Hybrid",
+      "path": "docs/ms-tree-m365-sql/ms-branch-exchange/ms-exo-hybrid-mailflow.md"
+    },
+    {
+      "id": "ms-m365-tenant-governance",
+      "name": "M365 Tenant Governance and Compliance",
+      "level": "Enterprise",
+      "tree": "Exchange/M365 & SQL Server",
+      "branch": "Exchange Online & Hybrid",
+      "path": "docs/ms-tree-m365-sql/ms-branch-exchange/ms-m365-tenant-governance.md"
+    },
+    {
+      "id": "ms-sql-alwayson-ag",
+      "name": "SQL Server Always On Availability Groups",
+      "level": "Expert",
+      "tree": "Exchange/M365 & SQL Server",
+      "branch": "SQL Server Platform",
+      "path": "docs/ms-tree-m365-sql/ms-branch-sqlserver/ms-sql-alwayson-ag.md"
+    },
+    {
+      "id": "ms-sql-performance-tuning",
+      "name": "SQL Server Performance Tuning Methodology",
+      "level": "Advanced",
+      "tree": "Exchange/M365 & SQL Server",
+      "branch": "SQL Server Platform",
+      "path": "docs/ms-tree-m365-sql/ms-branch-sqlserver/ms-sql-performance-tuning.md"
+    },
+    {
+      "id": "ms-sql-security-tde",
+      "name": "SQL Server Security Transparent Data Encryption and Always Encrypted",
+      "level": "Advanced",
+      "tree": "Exchange/M365 & SQL Server",
+      "branch": "SQL Server Platform",
+      "path": "docs/ms-tree-m365-sql/ms-branch-sqlserver/ms-sql-security-tde.md"
+    },
+    {
+      "id": "ms-azure-sql-migration",
+      "name": "Migration to Azure SQL Database and SQL Managed Instance Assessment",
+      "level": "Advanced",
+      "tree": "Exchange/M365 & SQL Server",
+      "branch": "SQL Server Platform",
+      "path": "docs/ms-tree-m365-sql/ms-branch-sqlserver/ms-azure-sql-migration.md"
+    },
+    {
+      "id": "ms-intune-autopilot",
+      "name": "Windows Autopilot and Intune Zero-Touch Device Provisioning",
+      "level": "Intermediate",
+      "tree": "Intune/SCCM & Azure Stack HCI",
+      "branch": "Intune Modern Management",
+      "path": "docs/ms-tree-endpoint-hci/ms-branch-intune/ms-intune-autopilot.md"
+    },
+    {
+      "id": "ms-sccm-comanagement",
+      "name": "ConfigMgr and Intune Co-management for Windows Workload Transition",
+      "level": "Advanced",
+      "tree": "Intune/SCCM & Azure Stack HCI",
+      "branch": "Intune Modern Management",
+      "path": "docs/ms-tree-endpoint-hci/ms-branch-intune/ms-sccm-comanagement.md"
+    },
+    {
+      "id": "ms-hci-architecture",
+      "name": "Azure Stack HCI and Hyper-V Failover Cluster Architecture",
+      "level": "Enterprise",
+      "tree": "Intune/SCCM & Azure Stack HCI",
+      "branch": "Azure Stack HCI / Azure Local",
+      "path": "docs/ms-tree-endpoint-hci/ms-branch-hci/ms-hci-architecture.md"
+    },
+    {
+      "id": "ms-hci-arc-hybrid",
+      "name": "Azure Arc Hybrid Management for Windows Estates",
+      "level": "Advanced",
+      "tree": "Intune/SCCM & Azure Stack HCI",
+      "branch": "Azure Stack HCI / Azure Local",
+      "path": "docs/ms-tree-endpoint-hci/ms-branch-hci/ms-hci-arc-hybrid.md"
+    },
+    {
+      "id": "ms-powershell-remoting-estate",
+      "name": "PowerShell Remoting, Sessions and Windows Server Estate Inventory Reporting",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Automation: PowerShell, Graph and Configuration",
+      "branch": "PowerShell and Microsoft Graph",
+      "path": "docs/ms-tree-automation/ms-branch-powershell-graph/ms-powershell-remoting-estate.md"
+    },
+    {
+      "id": "ms-graph-api-sdk",
+      "name": "Microsoft Graph API and Graph PowerShell SDK for Entra ID and Microsoft 365 Automation",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Automation: PowerShell, Graph and Configuration",
+      "branch": "PowerShell and Microsoft Graph",
+      "path": "docs/ms-tree-automation/ms-branch-powershell-graph/ms-graph-api-sdk.md"
+    },
+    {
+      "id": "ms-dsc-machine-config",
+      "name": "PowerShell DSC and Azure Machine Configuration for Windows Server Drift",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Automation: PowerShell, Graph and Configuration",
+      "branch": "Desired State and Patch Orchestration",
+      "path": "docs/ms-tree-automation/ms-branch-desiredstate/ms-dsc-machine-config.md"
+    },
+    {
+      "id": "ms-patch-orchestration",
+      "name": "WSUS, Azure Update Manager and Windows Autopatch Patch Orchestration",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Automation: PowerShell, Graph and Configuration",
+      "branch": "Desired State and Patch Orchestration",
+      "path": "docs/ms-tree-automation/ms-branch-desiredstate/ms-patch-orchestration.md"
+    },
+    {
+      "id": "ms-ad-to-entra-modernisation",
+      "name": "Active Directory Domain Services to Entra ID Cloud-Only Identity Modernisation",
+      "level": "Enterprise",
+      "tree": "Microsoft Estate Modernisation and End-of-Support",
+      "branch": "Identity and Device Modernisation",
+      "path": "docs/ms-tree-modernisation/ms-branch-identity-modernisation/ms-ad-to-entra-modernisation.md"
+    },
+    {
+      "id": "ms-sccm-to-intune-migration",
+      "name": "Configuration Manager to Intune Modern Management Migration",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Modernisation and End-of-Support",
+      "branch": "Identity and Device Modernisation",
+      "path": "docs/ms-tree-modernisation/ms-branch-identity-modernisation/ms-sccm-to-intune-migration.md"
+    },
+    {
+      "id": "ms-fileserver-sharepoint-migration",
+      "name": "Windows File Server to SharePoint Online and OneDrive Migration",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Modernisation and End-of-Support",
+      "branch": "Workload Modernisation and Decommissioning",
+      "path": "docs/ms-tree-modernisation/ms-branch-workload-modernisation/ms-fileserver-sharepoint-migration.md"
+    },
+    {
+      "id": "ms-exchange-decommission-esu",
+      "name": "On-Premises Exchange Server Decommissioning and Extended Security Updates",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Modernisation and End-of-Support",
+      "branch": "Workload Modernisation and Decommissioning",
+      "path": "docs/ms-tree-modernisation/ms-branch-workload-modernisation/ms-exchange-decommission-esu.md"
+    },
+    {
+      "id": "ms-estate-documentation",
+      "name": "Microsoft Estate As-Built Documentation Configuration Baseline and Handover Records",
+      "level": "Advanced",
+      "tree": "Microsoft Estate Modernisation and End-of-Support",
+      "branch": "Workload Modernisation and Decommissioning",
+      "path": "docs/ms-tree-modernisation/ms-branch-workload-modernisation/ms-estate-documentation.md"
+    },
+    {
+      "id": "ms-defender-xdr-identity",
+      "name": "Microsoft Defender XDR and Defender for Identity Active Directory Attack Detection",
+      "level": "Advanced",
+      "tree": "Microsoft Defender, Sentinel and Purview Governance",
+      "branch": "Defender XDR and Sentinel Operations",
+      "path": "docs/ms-tree-security-governance/ms-branch-defender-sentinel/ms-defender-xdr-identity.md"
+    },
+    {
+      "id": "ms-sentinel-kql-hunting",
+      "name": "Microsoft Sentinel Analytics Rules and KQL Threat Hunting",
+      "level": "Advanced",
+      "tree": "Microsoft Defender, Sentinel and Purview Governance",
+      "branch": "Defender XDR and Sentinel Operations",
+      "path": "docs/ms-tree-security-governance/ms-branch-defender-sentinel/ms-sentinel-kql-hunting.md"
+    },
+    {
+      "id": "ms-purview-insider-risk",
+      "name": "Microsoft Purview Insider Risk Communication Compliance and Compliance Manager",
+      "level": "Enterprise",
+      "tree": "Microsoft Defender, Sentinel and Purview Governance",
+      "branch": "Microsoft Purview Information Protection and Compliance",
+      "path": "docs/ms-tree-security-governance/ms-branch-purview/ms-purview-insider-risk.md"
+    },
+    {
+      "id": "ms-teams-governance",
+      "name": "Microsoft Teams Governance, Lifecycle and Guest Access Policy",
+      "level": "Advanced",
+      "tree": "Microsoft 365 Workplace and Commercial Models",
+      "branch": "Teams Governance and Tenant Moves",
+      "path": "docs/ms-tree-workplace-commercial/ms-branch-m365-workplace/ms-teams-governance.md"
+    },
+    {
+      "id": "ms-tenant-to-tenant-migration",
+      "name": "Microsoft 365 Tenant-to-Tenant Migration for Mergers and Divestitures",
+      "level": "Enterprise",
+      "tree": "Microsoft 365 Workplace and Commercial Models",
+      "branch": "Teams Governance and Tenant Moves",
+      "path": "docs/ms-tree-workplace-commercial/ms-branch-m365-workplace/ms-tenant-to-tenant-migration.md"
+    },
+    {
+      "id": "ms-teams-phone",
+      "name": "Microsoft Teams Phone Voice Routing and Meeting Room Devices",
+      "level": "Advanced",
+      "tree": "Microsoft 365 Workplace and Commercial Models",
+      "branch": "Teams Governance and Tenant Moves",
+      "path": "docs/ms-tree-workplace-commercial/ms-branch-m365-workplace/ms-teams-phone.md"
+    },
+    {
+      "id": "ms-licensing-ea-csp-mca",
+      "name": "Microsoft Enterprise Agreement CSP and MCA Licensing Agreements and True-Up",
+      "level": "Advanced",
+      "tree": "Microsoft 365 Workplace and Commercial Models",
+      "branch": "Agreements, Licence Models and Support",
+      "path": "docs/ms-tree-workplace-commercial/ms-branch-commercial-licensing/ms-licensing-ea-csp-mca.md"
+    },
+    {
+      "id": "ms-licensing-cal-sa",
+      "name": "Windows Server and SQL Server CAL Models Software Assurance and Hybrid Benefit",
+      "level": "Advanced",
+      "tree": "Microsoft 365 Workplace and Commercial Models",
+      "branch": "Agreements, Licence Models and Support",
+      "path": "docs/ms-tree-workplace-commercial/ms-branch-commercial-licensing/ms-licensing-cal-sa.md"
+    },
+    {
+      "id": "ms-licensing-orientation",
+      "name": "Microsoft 365 E3 E5 Licensing Orientation and Add-On Selection",
+      "level": "Beginner",
+      "tree": "Microsoft 365 Workplace and Commercial Models",
+      "branch": "Agreements, Licence Models and Support",
+      "path": "docs/ms-tree-workplace-commercial/ms-branch-commercial-licensing/ms-licensing-orientation.md"
+    },
+    {
+      "id": "ms-winserver-roles-features",
+      "name": "Windows Server Roles Features and Server Manager Deployment Fundamentals",
+      "level": "Beginner",
+      "tree": "Windows Server Platform Foundations",
+      "branch": "Roles, Features and Web Workload Hosting",
+      "path": "docs/ms-tree-winserver-foundations/ms-branch-winserver-platform/ms-winserver-roles-features.md"
+    },
+    {
+      "id": "ms-iis-web-hosting",
+      "name": "IIS Web Server Application Pools and Windows Web Workload Hosting",
+      "level": "Intermediate",
+      "tree": "Windows Server Platform Foundations",
+      "branch": "Roles, Features and Web Workload Hosting",
+      "path": "docs/ms-tree-winserver-foundations/ms-branch-winserver-platform/ms-iis-web-hosting.md"
+    },
+    {
+      "id": "ms-winserver-upgrade",
+      "name": "Windows Server In-Place Upgrade and Migration Path Planning",
+      "level": "Advanced",
+      "tree": "Windows Server Platform Foundations",
+      "branch": "Roles, Features and Web Workload Hosting",
+      "path": "docs/ms-tree-winserver-foundations/ms-branch-winserver-platform/ms-winserver-upgrade.md"
+    },
+    {
+      "id": "ms-rds-avd",
+      "name": "Remote Desktop Services Session Hosts and Azure Virtual Desktop",
+      "level": "Advanced",
+      "tree": "Windows Server Platform Foundations",
+      "branch": "Roles, Features and Web Workload Hosting",
+      "path": "docs/ms-tree-winserver-foundations/ms-branch-winserver-platform/ms-rds-avd.md"
+    },
+    {
+      "id": "ms-powerapps-dataverse",
+      "name": "Power Apps Dataverse and Low-Code Application Platform Governance",
+      "level": "Advanced",
+      "tree": "Power Platform, Dataverse and Low-Code Governance",
+      "branch": "Application Platform and Conversational Agents",
+      "path": "docs/ms-tree-power-platform/ms-branch-powerplatform/ms-powerapps-dataverse.md"
+    },
+    {
+      "id": "ms-copilot-studio",
+      "name": "Copilot Studio Low-Code Agents and Conversational Automation",
+      "level": "Advanced",
+      "tree": "Power Platform, Dataverse and Low-Code Governance",
+      "branch": "Application Platform and Conversational Agents",
+      "path": "docs/ms-tree-power-platform/ms-branch-powerplatform/ms-copilot-studio.md"
+    },
+    {
+      "id": "ms-security-copilot",
+      "name": "Microsoft Security Copilot and AI-Assisted Security Operations",
+      "level": "Advanced",
+      "tree": "AI-Assisted Security Operations and Directory Recovery",
+      "branch": "AI in the SOC and Forest Recovery",
+      "path": "docs/ms-tree-ai-secops-recovery/ms-branch-secops-recovery/ms-security-copilot.md"
+    },
+    {
+      "id": "ms-ad-forest-recovery",
+      "name": "Active Directory Forest Recovery and Domain Controller Rebuild",
+      "level": "Enterprise",
+      "tree": "AI-Assisted Security Operations and Directory Recovery",
+      "branch": "AI in the SOC and Forest Recovery",
+      "path": "docs/ms-tree-ai-secops-recovery/ms-branch-secops-recovery/ms-ad-forest-recovery.md"
+    },
+    {
+      "id": "ms-sql-recovery-models",
+      "name": "SQL Server Backup Restore Recovery Models and Point-in-Time Restore",
+      "level": "Advanced",
+      "tree": "SQL Recovery Models, Azure Backup and Site Recovery",
+      "branch": "Recovery Models, Vaults and Replication",
+      "path": "docs/ms-tree-data-protection/ms-branch-data-protection/ms-sql-recovery-models.md"
+    },
+    {
+      "id": "ms-azure-backup-workloads",
+      "name": "Azure Backup for Microsoft Workloads Recovery Services Vault and Retention",
+      "level": "Advanced",
+      "tree": "SQL Recovery Models, Azure Backup and Site Recovery",
+      "branch": "Recovery Models, Vaults and Replication",
+      "path": "docs/ms-tree-data-protection/ms-branch-data-protection/ms-azure-backup-workloads.md"
+    },
+    {
+      "id": "ms-site-recovery",
+      "name": "Azure Site Recovery Replication Failover Plans and Recovery Testing",
+      "level": "Advanced",
+      "tree": "SQL Recovery Models, Azure Backup and Site Recovery",
+      "branch": "Recovery Models, Vaults and Replication",
+      "path": "docs/ms-tree-data-protection/ms-branch-data-protection/ms-site-recovery.md"
+    },
+    {
+      "id": "ms-fabric-onelake",
+      "name": "Microsoft Fabric Unified Analytics OneLake and Data Governance",
+      "level": "Advanced",
+      "tree": "Unified Analytics, OneLake and Semantic Models",
+      "branch": "Fabric and the Semantic Layer",
+      "path": "docs/ms-tree-data-analytics/ms-branch-fabric-analytics/ms-fabric-onelake.md"
+    },
+    {
+      "id": "ms-powerbi-direct-lake",
+      "name": "Power BI Semantic Models Direct Lake Mode and Capacity Planning",
+      "level": "Advanced",
+      "tree": "Unified Analytics, OneLake and Semantic Models",
+      "branch": "Fabric and the Semantic Layer",
+      "path": "docs/ms-tree-data-analytics/ms-branch-fabric-analytics/ms-powerbi-direct-lake.md"
+    }
+  ]
+}
